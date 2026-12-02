@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ludo Battle Tournament</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;font-family:Arial,sans-serif;
+ background:linear-gradient(135deg,#21105c,#5224a8);
+ color:white;text-align:center;
+}
+header{padding:25px 10px;background:#160b3d}
+h1{color:#ffdb38;font-size:30px}
+.hero{padding:35px 15px}
+.card{
+ background:white;color:#222;
+ margin:15px auto;padding:22px;
+ border-radius:18px;max-width:420px;
+ box-shadow:0 5px 20px #0005;
+}
+.price{font-size:30px;color:#6a32c5;font-weight:bold}
+button{
+ background:#ffbd20;color:#26104d;
+ border:0;border-radius:12px;
+ padding:14px 25px;font-size:17px;
+ font-weight:bold;cursor:pointer;
+}
+input{
+ width:100%;padding:13px;margin:8px 0;
+ border:1px solid #ccc;border-radius:9px;
+ font-size:16px;
+}
+footer{padding:25px;color:#ddd}
+</style>
+</head>
+<body>
+<header>
+<h1>🎲 LUDO BATTLE 🎲</h1>
+<p>Welcome to Ludo Battle Tournament</p>
+</header>
+<section class="hero">
+<h2>🏆 Play & Win Big!</h2>
+<p>Join our exciting Ludo tournaments.</p>
+</section>
+<div class="card">
+<h2>🎮 Tournament Entry</h2>
+<p>Entry Fee</p>
+<div class="price">৳৫০</div>
+<p>Winner gets the full prize pool!</p>
+<button onclick="document.getElementById('join').scrollIntoView()">Join Tournament</button>
+</div>
+<div class="card" id="join">
+<h2>👤 Player Registration</h2>
+<input id="name" placeholder="Your Name">
+<input id="phone" placeholder="Phone Number">
+<button onclick="register()">Register Now</button>
+<p id="msg"></p>
+</div>
+<footer>© 2026 Ludo Battle. All rights reserved.</footer>
+<script>
+function register(){
+let n=document.getElementById('name').value.trim();
+let p=document.getElementById('phone').value.trim();
+if(!n||!p){
+document.getElementById('msg').innerText="Please enter your name and phone number.";
+return;
+}
+document.getElementById('msg').innerText="Registration details received! Admin confirmation is required.";
+}
+</script>
+</body>
+</html>
